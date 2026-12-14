@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">AppExamen</string>
+    <string name="Personal_chip">Personal</string>
+    <string name="Family_chip">Familia</string>
+    <string name="Task_chip">Feina</string>
+    <string name="all_chip">Totes</string>
+
 </resources>
